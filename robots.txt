@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://flaminis.github.io/fairbankswelldrilling/sitemap.xml

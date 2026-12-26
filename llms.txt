@@ -1,12 +1,29 @@
 # Fairbanks Well Drilling
+> Independent quote and referral service for well drilling in Fairbanks, Alaska (Fairbanks North Star Borough). Not a contractor.
 
-> Independent referral and quote service for well drilling, well pump replacement, well repair, frozen well lines and well water testing in Fairbanks, North Pole and nearby communities in the Fairbanks North Star Borough, Alaska. Not a drilling contractor. Requests are passed to independent local contractors.
+## Disclosure
+Fairbanks Well Drilling forwards homeowner and property-owner quote requests to independent local providers who perform the work and set their own prices. Phone: Phone line coming soon. Email: 9mzk53z1@mail.grokbot.com.
 
-## Key pages
-- [Home](https://flaminis.github.io/fairbankswelldrilling/)
-- [Services](https://flaminis.github.io/fairbankswelldrilling/services/)
-- [Service area](https://flaminis.github.io/fairbankswelldrilling/areas/)
-- [Well drilling costs](https://flaminis.github.io/fairbankswelldrilling/costs/)
+## Services
+- [Residential well drilling](https://flaminis.github.io/fairbankswelldrilling/services/residential-well-drilling/): New drilled water wells for homes, cabins, and raw lots across Fairbanks and surrounding valleys.
+- [Well pump replacement](https://flaminis.github.io/fairbankswelldrilling/services/well-pump-replacement/): Submersible pumps, jet pumps, pressure tanks, switches, and drop-pipe replacements.
+- [Well repair & deepening](https://flaminis.github.io/fairbankswelldrilling/services/well-repair-and-deepening/): Low yield, sediment issues, rehabilitation, or deepening an underperforming existing well.
+- [Frozen wells & water lines](https://flaminis.github.io/fairbankswelldrilling/services/frozen-well-lines/): Winter thaw requests for frozen casings, pitless adapters, and buried service lines.
+- [Well water testing](https://flaminis.github.io/fairbankswelldrilling/services/well-water-testing/): Testing coordination for arsenic, iron, manganese, nitrates, bacteria, and hardness.
+- [Commercial & agricultural wells](https://flaminis.github.io/fairbankswelldrilling/services/commercial-well-drilling/): Higher-capacity wells for businesses, shops, lodges, greenhouses, and rural operations.
+
+## Service Areas
+- [Fairbanks](https://flaminis.github.io/fairbankswelldrilling/areas/fairbanks/): City limits and nearby residential neighborhoods
+- [North Pole](https://flaminis.github.io/fairbankswelldrilling/areas/north-pole/): North Pole & Badger Road corridor
+- [Ester](https://flaminis.github.io/fairbankswelldrilling/areas/ester/): Ester & Parks Highway west
+- [Fox](https://flaminis.github.io/fairbankswelldrilling/areas/fox/): Fox & lower Goldstream area
+- [Goldstream Valley](https://flaminis.github.io/fairbankswelldrilling/areas/goldstream-valley/): Goldstream & Ballaine Road
+- [Two Rivers](https://flaminis.github.io/fairbankswelldrilling/areas/two-rivers/): Two Rivers & Chena Hot Springs Rd
+- [Salcha](https://flaminis.github.io/fairbankswelldrilling/areas/salcha/): Salcha & Richardson Highway SE
+- [College & Farmers Loop](https://flaminis.github.io/fairbankswelldrilling/areas/college-and-farmers-loop/): College, Farmers Loop & north side
+
+## Key Pages
+- [Cost Guide](https://flaminis.github.io/fairbankswelldrilling/costs/)
 - [FAQ](https://flaminis.github.io/fairbankswelldrilling/faq/)
-- [Request quotes](https://flaminis.github.io/fairbankswelldrilling/quote/)
-- [About](https://flaminis.github.io/fairbankswelldrilling/about/)
+- [Request Quotes](https://flaminis.github.io/fairbankswelldrilling/quote/)
+- [About & Photo Credits](https://flaminis.github.io/fairbankswelldrilling/about/)
