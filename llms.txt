@@ -1,0 +1,12 @@
+# Fairbanks Well Drilling
+
+> Independent referral and quote service for well drilling, well pump replacement, well repair, frozen well lines and well water testing in Fairbanks, North Pole and nearby communities in the Fairbanks North Star Borough, Alaska. Not a drilling contractor. Requests are passed to independent local contractors.
+
+## Key pages
+- [Home](https://flaminis.github.io/fairbankswelldrilling/)
+- [Services](https://flaminis.github.io/fairbankswelldrilling/services/)
+- [Service area](https://flaminis.github.io/fairbankswelldrilling/areas/)
+- [Well drilling costs](https://flaminis.github.io/fairbankswelldrilling/costs/)
+- [FAQ](https://flaminis.github.io/fairbankswelldrilling/faq/)
+- [Request quotes](https://flaminis.github.io/fairbankswelldrilling/quote/)
+- [About](https://flaminis.github.io/fairbankswelldrilling/about/)
